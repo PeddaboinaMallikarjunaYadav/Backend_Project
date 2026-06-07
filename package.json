@@ -1,10 +1,10 @@
 {
   "name": "node_practice_2",
   "version": "1.0.0",
-  "description": "This is a full stack application that uses Node.js backend and Postgresql for the database.",
+  "description": "This is a full stack application that uses Node.js backend and Postgresql for the database & JWT authentication.",
   "main": "index.js",
   "scripts": {
-    "dev": "nodemon src/index.js",
+    "dev": "node --watch --env-file=.env --experimental-strip-types --experimental-sqlite ./src/index.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
