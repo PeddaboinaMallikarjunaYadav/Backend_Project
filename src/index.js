@@ -1,7 +1,9 @@
 import express from "express";
 import path, { dirname } from "path";
 import { fileURLToPath } from "url";
-import authRoutes from "./routes/auth.routes.js"
+import authRouters from "./routes/auth.routes.js";
+import todosRouters from "./routes/todo.routes.js";
+import authMiddleware from "./middleware/auth.js";
 
 const app = express();
 const PORT = process.env.PORT || 5000;
@@ -23,8 +25,8 @@ app.get("/", (req, res) => {
 });
 
 // Routers
-
-app.use("/auth", authRoutes)
+app.use("/auth", authRouters);
+app.use("/todos", authMiddleware, todosRouters);
 
 app.listen(PORT, () => {
   console.log(`The server is running on http://localhost:${PORT}`);

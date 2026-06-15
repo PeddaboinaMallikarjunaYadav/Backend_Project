@@ -1,0 +1,23 @@
+### GET /
+
+GET http://localhost:5000
+
+### POST Auth/register Enulator 
+
+POST http://localhost:5000/auth/register
+Content-Type: application/json
+
+{
+    "username" : "Mallikarjuna",
+    "password" : "123446765"
+}
+
+### POST auth/login
+
+POST http://localhost:5000/auth/login
+Content-Type: application/json
+
+{
+    "username": "Mallikarjuna",
+    "password" : "123446765"
+}
